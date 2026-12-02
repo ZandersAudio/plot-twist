@@ -1,0 +1,5 @@
+#pragma once
+
+#ifndef PLOTTWIST_RT_NONBLOCKING
+#define PLOTTWIST_RT_NONBLOCKING
+#endif
